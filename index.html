@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-    <title>Unitec - Terminal de Fichaje</title>
+    <title>Terminal de Fichaje</title>
     <style>
         * {
             margin: 0;
@@ -13,7 +13,7 @@
         }
 
         body {
-            background: linear-gradient(135deg, #0A2463, #1E3A8A);
+            background: linear-gradient(135deg, #2C3E50, #1A1A2E);
             color: white;
             min-height: 100vh;
             display: flex;
@@ -26,42 +26,41 @@
 
         .container {
             max-width: 600px;
-            background: rgba(255, 255, 255, 0.1);
+            background: rgba(255, 255, 255, 0.08);
             backdrop-filter: blur(10px);
             border-radius: 20px;
             padding: 40px;
-            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
-            border: 1px solid rgba(255, 255, 255, 0.15);
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.1);
         }
 
         h1 {
-            font-size: 2.5rem;
-            margin-bottom: 20px;
+            font-size: 2.2rem;
+            margin-bottom: 25px;
             font-weight: 700;
             letter-spacing: 1px;
+            color: #4ECDC4;
         }
 
         p {
-            font-size: 1.2rem;
-            line-height: 1.6;
-            margin-bottom: 25px;
-            opacity: 0.9;
+            font-size: 1.25rem;
+            line-height: 1.7;
+            margin-bottom: 20px;
+            opacity: 0.95;
         }
 
-        .status {
-            display: inline-block;
-            background: #4CAF50;
-            color: white;
-            padding: 8px 20px;
-            border-radius: 30px;
+        .highlight {
+            background: rgba(78, 205, 196, 0.2);
+            padding: 12px 20px;
+            border-radius: 12px;
             font-weight: bold;
-            margin-top: 15px;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            margin: 20px 0;
+            border-left: 4px solid #4ECDC4;
         }
 
         .footer {
             margin-top: 30px;
-            font-size: 0.9rem;
+            font-size: 0.95rem;
             opacity: 0.7;
         }
 
@@ -70,9 +69,12 @@
                 padding: 25px;
             }
             h1 {
-                font-size: 2rem;
+                font-size: 1.8rem;
             }
             p {
+                font-size: 1.1rem;
+            }
+            .highlight {
                 font-size: 1rem;
             }
         }
@@ -80,11 +82,19 @@
 </head>
 <body>
     <div class="container">
-        <h1>✨ Unitec</h1>
-        <p>Sistema de fichaje inteligente para empresas.</p>
-        <p>Acérquese con su tarjeta RFID para registrar su entrada o salida.</p>
-        <div class="status">✅ Sistema activo</div>
-        <div class="footer">Terminal v1.0 • Listo para uso</div>
+        <h1>📍 Terminal de Fichaje</h1>
+        
+        <p>Este dispositivo necesita configurarse antes de su uso.</p>
+        
+        <div class="highlight">
+            👉 Mantén pulsado en la pantalla durante 3 segundos, tres veces seguidas.
+        </div>
+
+        <p>Aparecerá un menú para introducir la dirección web del sistema de fichaje.</p>
+        
+        <div class="footer">
+            Siga las instrucciones del administrador
+        </div>
     </div>
 </body>
 </html>
